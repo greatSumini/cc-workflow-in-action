@@ -1,0 +1,127 @@
+{
+  "collectionDate": "2026-01-02T00:00:00Z",
+  "channel": {
+    "name": "커서맛피아 Cursor맛피아",
+    "handle": "@커서맛피아",
+    "channelId": "UC6xro-nRXlpa4A5UoeFKUDA",
+    "url": "https://www.youtube.com/@커서맛피아",
+    "category": "tech"
+  },
+  "collectionMethod": "YouTube Data API v3",
+  "videosCollected": 10,
+  "videos": [
+    {
+      "videoId": "4huGq84wLdY",
+      "title": "Claude Code로 Agent 만드는 법",
+      "url": "https://www.youtube.com/watch?v=4huGq84wLdY",
+      "publishedAt": "2026-01-02T11:09:34Z",
+      "viewCount": 329,
+      "likeCount": 24,
+      "commentCount": 0,
+      "duration": "Live",
+      "file": "claude-code-agent-tutorial.md"
+    },
+    {
+      "videoId": "EJktHGJiVcE",
+      "title": "바이브코딩 라이브 | 메리크리스마스 with Claude Code",
+      "url": "https://www.youtube.com/watch?v=EJktHGJiVcE",
+      "publishedAt": "2025-12-26T01:15:03Z",
+      "viewCount": 2401,
+      "likeCount": 86,
+      "commentCount": 7,
+      "duration": "PT2H2M3S",
+      "file": "merry-christmas-with-claude-code.md"
+    },
+    {
+      "videoId": "wDP91skrk5M",
+      "title": "How I Claude Code - AI에이전트 성능을 극대화하는 방법",
+      "url": "https://www.youtube.com/watch?v=wDP91skrk5M",
+      "publishedAt": "2025-12-19T02:02:42Z",
+      "viewCount": 9733,
+      "likeCount": 344,
+      "commentCount": 27,
+      "duration": "PT2H39M1S",
+      "file": "how-i-claude-code-ai-agent-optimization.md"
+    },
+    {
+      "videoId": "0ID44TZTIGI",
+      "title": "바이브코딩으로 백엔드/MCP 만드는 법 공개합니다 | 설계부터 배포까지",
+      "url": "https://www.youtube.com/watch?v=0ID44TZTIGI",
+      "publishedAt": "2025-10-29T15:03:45Z",
+      "viewCount": 1688,
+      "likeCount": 48,
+      "commentCount": 4,
+      "duration": "PT23M49S",
+      "file": "backend-mcp-development-tutorial.md"
+    },
+    {
+      "videoId": "b1yURKEWG4E",
+      "title": "바이브코딩 라이브 | 인터렉티브 웹 클론코딩 #1",
+      "url": "https://www.youtube.com/watch?v=b1yURKEWG4E",
+      "publishedAt": "2025-10-18T02:37:25Z",
+      "viewCount": 1819,
+      "likeCount": 62,
+      "commentCount": 4,
+      "duration": "PT3H11M49S",
+      "file": "interactive-web-clone-coding-1.md"
+    },
+    {
+      "videoId": "wKwr2nYavH8",
+      "title": "바이브코딩 툴 여러개를 동시에 관리하는 법",
+      "url": "https://www.youtube.com/watch?v=wKwr2nYavH8",
+      "publishedAt": "2025-10-12T09:11:37Z",
+      "viewCount": 1458,
+      "likeCount": 54,
+      "commentCount": 8,
+      "duration": "PT4M4S",
+      "file": "managing-multiple-vibe-coding-tools.md"
+    },
+    {
+      "videoId": "JMEFRM7a_sg",
+      "title": "바이브코딩 무엇이든 물어보살 1탄",
+      "url": "https://www.youtube.com/watch?v=JMEFRM7a_sg",
+      "publishedAt": "2025-09-19T14:35:24Z",
+      "viewCount": 1058,
+      "likeCount": 21,
+      "commentCount": 2,
+      "duration": "PT7M28S",
+      "file": "vibe-coding-qa-session-1.md"
+    },
+    {
+      "videoId": "OLGG_URLSjI",
+      "title": "개발자를 위한 프롬프트 테크닉",
+      "url": "https://www.youtube.com/watch?v=OLGG_URLSjI",
+      "publishedAt": "2025-08-22T13:03:18Z",
+      "viewCount": 3286,
+      "likeCount": 117,
+      "commentCount": 13,
+      "duration": "PT4M43S",
+      "file": "prompt-techniques-for-developers.md"
+    },
+    {
+      "videoId": "ZWAsMQE6RJY",
+      "title": "30분만에 SaaS 런칭하기 (with 부스터 템플릿)",
+      "url": "https://www.youtube.com/watch?v=ZWAsMQE6RJY",
+      "publishedAt": "2025-08-22T01:51:39Z",
+      "viewCount": 2043,
+      "likeCount": 48,
+      "commentCount": 4,
+      "duration": "PT2H20M45S",
+      "file": "saas-launch-in-30-minutes.md"
+    },
+    {
+      "videoId": "oJv7YoSDy4k",
+      "title": "바이브코딩 켠김에왕까지 | SaaS? 만들어볼게요.",
+      "url": "https://www.youtube.com/watch?v=oJv7YoSDy4k",
+      "publishedAt": "2025-08-14T17:42:49Z",
+      "viewCount": 5581,
+      "likeCount": 154,
+      "commentCount": 10,
+      "duration": "PT6H21M43S",
+      "file": "vibe-coding-saas-development.md"
+    }
+  ],
+  "totalViews": 28370,
+  "totalLikes": 962,
+  "totalComments": 79
+}

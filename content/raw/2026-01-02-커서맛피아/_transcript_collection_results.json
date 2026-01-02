@@ -1,0 +1,87 @@
+{
+  "total": 10,
+  "success": 9,
+  "failed": 1,
+  "files": [
+    {
+      "filename": "backend-mcp-development-tutorial.md",
+      "videoId": "0ID44TZTIGI",
+      "hasTranscript": true,
+      "language": "ko",
+      "textLength": 5995,
+      "error": null
+    },
+    {
+      "filename": "claude-code-agent-tutorial.md",
+      "videoId": "4huGq84wLdY",
+      "hasTranscript": false,
+      "language": null,
+      "textLength": 0,
+      "error": "Transcripts disabled"
+    },
+    {
+      "filename": "how-i-claude-code-ai-agent-optimization.md",
+      "videoId": "wDP91skrk5M",
+      "hasTranscript": true,
+      "language": "ko",
+      "textLength": 48589,
+      "error": null
+    },
+    {
+      "filename": "interactive-web-clone-coding-1.md",
+      "videoId": "b1yURKEWG4E",
+      "hasTranscript": true,
+      "language": "ko",
+      "textLength": 42894,
+      "error": null
+    },
+    {
+      "filename": "managing-multiple-vibe-coding-tools.md",
+      "videoId": "wKwr2nYavH8",
+      "hasTranscript": true,
+      "language": "ko",
+      "textLength": 2381,
+      "error": null
+    },
+    {
+      "filename": "merry-christmas-with-claude-code.md",
+      "videoId": "EJktHGJiVcE",
+      "hasTranscript": true,
+      "language": "ko",
+      "textLength": 29402,
+      "error": null
+    },
+    {
+      "filename": "prompt-techniques-for-developers.md",
+      "videoId": "OLGG_URLSjI",
+      "hasTranscript": true,
+      "language": "ko",
+      "textLength": 2463,
+      "error": null
+    },
+    {
+      "filename": "saas-launch-in-30-minutes.md",
+      "videoId": "ZWAsMQE6RJY",
+      "hasTranscript": true,
+      "language": "ko",
+      "textLength": 41332,
+      "error": null
+    },
+    {
+      "filename": "vibe-coding-qa-session-1.md",
+      "videoId": "JMEFRM7a_sg",
+      "hasTranscript": true,
+      "language": "ko",
+      "textLength": 4513,
+      "error": null
+    },
+    {
+      "filename": "vibe-coding-saas-development.md",
+      "videoId": "oJv7YoSDy4k",
+      "hasTranscript": true,
+      "language": "ko",
+      "textLength": 75971,
+      "error": null
+    }
+  ]
+}

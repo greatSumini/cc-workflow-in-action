@@ -1,0 +1,140 @@
+{
+  "version": "1.0",
+  "sessions": [
+    {
+      "id": "session-2026-01-02-001",
+      "createdAt": "2026-01-02T00:00:00Z",
+      "updatedAt": "2026-01-02T12:00:00Z",
+      "status": "completed",
+      "currentStep": "blogs-written",
+      "channel": {
+        "name": "커서맛피아",
+        "channelId": "UC6xro-nRXlpa4A5UoeFKUDA",
+        "url": "https://www.youtube.com/@커서맛피아"
+      },
+      "artifacts": {
+        "rawContentPath": "/Users/choesumin/Desktop/cc-system-main/content/raw/2026-01-02-커서맛피아",
+        "insightsPath": "/Users/choesumin/Desktop/cc-system-main/content/insights/2026-01-02-insights.md",
+        "selectedInsightsPath": "/Users/choesumin/Desktop/cc-system-main/content/selected/2026-01-02-selected-insights.md",
+        "selectedCount": 3,
+        "selectedInsights": [
+          "AI 코딩 시대의 프롬프트 엔지니어링 실전 가이드",
+          "MCP 개발부터 배포까지 완벽 가이드",
+          "30분 만에 SaaS 런칭하기"
+        ],
+        "outlines": [
+          "/Users/choesumin/Desktop/cc-system-main/content/outlines/2026-01-02-prompt-engineering-outline.md",
+          "/Users/choesumin/Desktop/cc-system-main/content/outlines/2026-01-02-mcp-development-outline.md",
+          "/Users/choesumin/Desktop/cc-system-main/content/outlines/2026-01-02-saas-launch-outline.md"
+        ],
+        "posts": [
+          "/Users/choesumin/Desktop/cc-system-main/content/posts/2026-01-02-prompt-engineering.md",
+          "/Users/choesumin/Desktop/cc-system-main/content/posts/2026-01-02-mcp-development.md",
+          "/Users/choesumin/Desktop/cc-system-main/content/posts/2026-01-02-saas-launch.md"
+        ],
+        "videosCollected": 10,
+        "videosWithTranscripts": 9,
+        "transcriptsFailed": 1,
+        "collectionMethod": "YouTube Data API v3",
+        "transcriptMethod": "youtube-transcript-api",
+        "totalTranscriptChars": 253540,
+        "insightsExtracted": 8,
+        "topInsights": 5,
+        "files": [
+          "claude-code-agent-tutorial.md",
+          "merry-christmas-with-claude-code.md",
+          "how-i-claude-code-ai-agent-optimization.md",
+          "backend-mcp-development-tutorial.md",
+          "interactive-web-clone-coding-1.md",
+          "managing-multiple-vibe-coding-tools.md",
+          "vibe-coding-qa-session-1.md",
+          "prompt-techniques-for-developers.md",
+          "saas-launch-in-30-minutes.md",
+          "vibe-coding-saas-development.md",
+          "collection-summary.json",
+          "_transcript_collection_results.json"
+        ]
+      },
+      "workflow": {
+        "steps": [
+          {
+            "name": "collect",
+            "status": "completed",
+            "completedAt": "2026-01-02T00:00:00Z"
+          },
+          {
+            "name": "collect-transcripts",
+            "status": "completed",
+            "completedAt": "2026-01-02T10:00:00Z",
+            "details": {
+              "successRate": "90%",
+              "totalVideos": 10,
+              "successfulTranscripts": 9,
+              "failedTranscripts": 1,
+              "language": "ko",
+              "transcriptType": "auto-generated"
+            }
+          },
+          {
+            "name": "extract-insights",
+            "status": "completed",
+            "completedAt": "2026-01-02T12:00:00Z",
+            "details": {
+              "totalInsights": 8,
+              "recommendedInsights": 5,
+              "topScoringInsight": {
+                "title": "AI 코딩 시대의 프롬프트 엔지니어링 실전 가이드",
+                "score": 9
+              },
+              "suggestedSeries": [
+                "AI 코딩 마스터 시리즈 (3부작)",
+                "솔로프러너를 위한 AI 개발 시리즈 (2부작)"
+              ]
+            }
+          },
+          {
+            "name": "write-outline",
+            "status": "completed",
+            "completedAt": "2026-01-02T14:00:00Z",
+            "details": {
+              "outlinesCreated": 3,
+              "processingMethod": "parallel",
+              "files": [
+                "2026-01-02-prompt-engineering-outline.md",
+                "2026-01-02-mcp-development-outline.md",
+                "2026-01-02-saas-launch-outline.md"
+              ]
+            }
+          },
+          {
+            "name": "write-blog",
+            "status": "completed",
+            "completedAt": "2026-01-02T15:00:00Z",
+            "details": {
+              "postsCreated": 3,
+              "processingMethod": "parallel",
+              "model": "opus",
+              "posts": [
+                {
+                  "file": "2026-01-02-prompt-engineering.md",
+                  "title": "AI에게 코딩 시킬 때 90%가 놓치는 3가지 프롬프트 원칙",
+                  "wordCount": "~2,800자"
+                },
+                {
+                  "file": "2026-01-02-mcp-development.md",
+                  "title": "30분만에 나만의 Claude MCP 서버 만들기",
+                  "wordCount": "~3,800자"
+                },
+                {
+                  "file": "2026-01-02-saas-launch.md",
+                  "title": "30분 만에 SaaS 런칭하기: AI 도구 완벽 활용 전략",
+                  "wordCount": "~2,700자"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
